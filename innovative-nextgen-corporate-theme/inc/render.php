@@ -35,9 +35,9 @@ function incc_banner_html($id, $title) {
 }
 /** Breadcrumbs under the page name in the banner. */
 function incc_crumbs($id) {
-	$c = ['<a href="' . esc_url(home_url('/')) . '">Home</a>']; foreach (array_reverse(get_post_ancestors($id)) as $a) $c[] = '<a href="' . esc_url(get_permalink($a)) . '">' . esc_html(get_the_title($a)) . '</a>';
+	$c = ['<a href="' . esc_url(home_url('/')) . '">' . esc_html__('Home', 'inc-corporate') . '</a>']; foreach (array_reverse(get_post_ancestors($id)) as $a) $c[] = '<a href="' . esc_url(get_permalink($a)) . '">' . esc_html(get_the_title($a)) . '</a>';
 	$c[] = '<span aria-current="page">' . esc_html(get_the_title($id)) . '</span>';
-	return '<nav class="crumbs" aria-label="Breadcrumb">' . implode('<i>/</i>', $c) . '</nav>';
+	return '<nav class="crumbs" aria-label="' . esc_attr__('Breadcrumb', 'inc-corporate') . '">' . implode('<i>/</i>', $c) . '</nav>';
 }
 /** A table that turns into cards on phones. */
 function incc_table($head, $rows) {

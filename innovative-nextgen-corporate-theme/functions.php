@@ -5,7 +5,7 @@
  */
 defined('ABSPATH') || exit;
 define('INCC_VER', '1.0.0');
-foreach (['media', 'options', 'design', 'types', 'render', 'blocks', 'counter', 'forms', 'search', 'setup', 'help'] as $f) require get_template_directory() . "/inc/$f.php";
+foreach (['media', 'options', 'design', 'extras', 'types', 'render', 'blocks', 'counter', 'forms', 'search', 'setup', 'help', 'site', 'license'] as $f) require get_template_directory() . "/inc/$f.php";
 
 add_action('after_setup_theme', function () {
 	load_theme_textdomain('inc-corporate', get_template_directory() . '/languages');
@@ -26,10 +26,12 @@ add_action('after_setup_theme', function () {
 
 add_action('wp_enqueue_scripts', function () {
 	$d = get_template_directory(); $u = get_template_directory_uri();
-	wp_enqueue_style('incc', "$u/assets/css/style.css", [], filemtime("$d/assets/css/style.css"));
-	if (is_rtl()) wp_enqueue_style('incc-rtl', "$u/assets/css/rtl.css", ['incc'], file_exists("$d/assets/css/rtl.css") ? filemtime("$d/assets/css/rtl.css") : INCC_VER);
+	$css = is_rtl() ? 'style-rtl' : 'style'; // style-rtl.css is the mirrored copy for right-to-left languages.
+	wp_enqueue_style('incc', "$u/assets/css/$css.css", [], filemtime("$d/assets/css/$css.css"));
 	wp_enqueue_script('incc', "$u/assets/js/main.js", [], filemtime("$d/assets/js/main.js"), ['in_footer' => true, 'strategy' => 'defer']);
-	wp_localize_script('incc', 'INCC', ['api' => esc_url_raw(rest_url('incc/v1/'))]);
+	wp_enqueue_script('incc-x', "$u/assets/js/extras.js", ['incc'], filemtime("$d/assets/js/extras.js"), ['in_footer' => true, 'strategy' => 'defer']);
+	wp_localize_script('incc', 'INCC', ['api' => esc_url_raw(rest_url('incc/v1/')), 't' => array_combine($s = ['No connection. Please try again.', 'Please add your CV.', 'Please enter a correct email address.', 'Please fill in all the fields.', 'Preview: the form is correct. It sends email on the live website.', 'Sending...', 'Sending…', 'The CV must be smaller than 5 MB.', 'The application could not be sent.', 'The message could not be sent.', 'This is a demo preview. On your website the application is sent to you by email.'], array_map(fn($x) => __($x, 'inc-corporate'), $s))]);
+	wp_add_inline_script('incc', 'function inccT(s){return (window.INCC&&INCC.t&&INCC.t[s])||s}', 'before');
 	if (!is_singular() || !has_blocks()) foreach (['wp-block-library', 'global-styles', 'classic-theme-styles'] as $h) wp_dequeue_style($h);
 }, 100);
 

@@ -2,7 +2,8 @@
 defined('ABSPATH') || exit;
 
 /** Colour presets: primary (buttons, highlights), secondary (page banners), dark (dark areas). */
-function incc_presets() {
+function incc_presets() { return apply_filters('incc_presets', incc_presets_all()); }
+function incc_presets_all() {
 	return [
 		'industrial' => ['Industrial Red', '#cd2122', '#1f5fae', '#16181c'],
 		'corporate'  => ['Corporate Blue', '#1d6fe0', '#0f2a4a', '#0d1420'],
@@ -15,7 +16,8 @@ function incc_presets() {
 	];
 }
 /** Fonts that ship with the theme (no font service is called). */
-function incc_fonts() {
+function incc_fonts() { return apply_filters('incc_fonts', incc_fonts_all()); }
+function incc_fonts_all() {
 	return ['montserrat' => 'Montserrat', 'open-sans' => 'Open Sans', 'inter' => 'Inter', 'poppins' => 'Poppins', 'roboto' => 'Roboto', 'lato' => 'Lato', 'raleway' => 'Raleway', 'playfair-display' => 'Playfair Display', 'nunito-sans' => 'Nunito Sans', 'dm-sans' => 'DM Sans'];
 }
 
@@ -24,7 +26,7 @@ function incc_schema() {
 	static $s; if ($s) return $s;
 	$p = []; foreach (incc_presets() as $k => $v) $p[$k] = $v[0]; $p['custom'] = 'Custom (use the colours below)';
 	$f = incc_fonts();
-	return $s = [
+	return $s = apply_filters('incc_schema', [
 	'general' => ['General', 'admin-home', [
 		'logo' => ['Logo', 'image', 'Shown in the header over pictures. A light (white) logo works best.'],
 		'logo_light' => ['Logo for the white header (optional)', 'image', 'Used when the page is scrolled in light mode. Empty = the main logo is darkened automatically.'],
@@ -84,7 +86,28 @@ function incc_schema() {
 		'p_cols' => ['Table columns', 'lines', 'One column name per line, up to 6. Each product gets a box for each column.'],
 		'p_merge' => ['Join equal values of the first column', 'check', 'Rows with the same first value share one cell.'],
 	]],
-	];
+	'careers' => ['Careers', 'businessman', [
+		'job_to' => ['Send applications to', 'text', 'Every application is also saved under Jobs → Applications, with the CV.'], 'job_btn' => ['Apply button text', 'text'], 'job_ok' => ['Text after applying', 'text'],
+		'job_cv' => ['Ask for a CV file', 'check'], 'job_cv_req' => ['The CV is required', 'check'],
+	]],
+	'maintenance' => ['Maintenance Mode', 'hammer', [
+		'mt_on' => ['Turn on', 'check', 'Visitors see only this page. You still see the full website while you are logged in.'],
+		'mt_type' => ['Page type', 'select', '', ['maintenance' => 'Maintenance – we are back soon', 'coming' => 'Coming soon – new website']],
+		'mt_title' => ['Heading', 'text'], 'mt_text' => ['Message', 'area'], 'mt_date' => ['Countdown to (optional)', 'date', 'Shows days, hours and minutes left.'],
+		'mt_bg' => ['Background picture (optional)', 'image'], 'mt_contact' => ['Show the email and social icons', 'check'],
+	]],
+	'cookies' => ['Cookie Notice', 'shield', [
+		'ck_on' => ['Show the cookie notice', 'check'], 'ck_text' => ['Notice text', 'area'], 'ck_accept' => ['Accept button', 'text'], 'ck_decline' => ['Decline button (empty = no button)', 'text'],
+		'ck_more' => ['Link text', 'text'], 'ck_url' => ['Link to', 'text', 'Usually your Privacy Policy page.'],
+		'ck_pos' => ['Position', 'select', '', ['bar' => 'Bar at the bottom', 'left' => 'Box at the bottom left', 'right' => 'Box at the bottom right']],
+		'ck_scripts' => ['Scripts to load only after "Accept"', 'code', 'Paste tracking code here (for example Google Analytics). It runs only for visitors who accept.'],
+	]],
+	'whatsapp' => ['WhatsApp', 'format-chat', [
+		'wa_on' => ['Show the WhatsApp button', 'check'], 'wa_number' => ['WhatsApp number', 'text', 'With country code, numbers only. Example: 13035550100'],
+		'wa_text' => ['First message (optional)', 'text', 'Filled in for the visitor.'], 'wa_label' => ['Label beside the button (optional)', 'text', 'Example: Chat with us'],
+		'wa_pos' => ['Position', 'select', '', ['right' => 'Bottom right', 'left' => 'Bottom left']], 'wa_where' => ['Show on', 'select', '', ['all' => 'All devices', 'mobile' => 'Phones only', 'desktop' => 'Computers only']],
+	]],
+	]);
 }
 
 function incc_defaults() {
@@ -98,10 +121,14 @@ function incc_defaults() {
 		'tr_on' => '1', 'tr_style' => 'flag', 'tr_langs' => "en|English|EN\nfr|Français|FR\nes|Español|ES\nar|العربية|AR",
 		'form_on' => '1', 'form_to' => get_option('admin_email'), 'form_btn' => 'Send message', 'form_ok' => 'Thank you, we will get back to you soon.',
 		'p_cols' => "Size\nCapacity\nWeight\nType", 'p_merge' => '1',
+		'job_to' => get_option('admin_email'), 'job_btn' => 'Apply for this job', 'job_ok' => 'Thank you. We have received your application and will contact you if you are shortlisted.', 'job_cv' => '1', 'job_cv_req' => '1',
+		'mt_type' => 'maintenance', 'mt_title' => 'We will be back soon', 'mt_text' => 'Our website is getting a few improvements. Please check back shortly.', 'mt_contact' => '1',
+		'ck_on' => '1', 'ck_text' => 'We use cookies to make this website work and to understand how it is used.', 'ck_accept' => 'Accept', 'ck_decline' => 'Decline', 'ck_more' => 'Privacy Policy', 'ck_url' => '/privacy-policy/', 'ck_pos' => 'bar',
+		'wa_pos' => 'right', 'wa_where' => 'all', 'wa_label' => 'Chat with us',
 	];
 }
 function incc_data() { static $d; return $d ?? $d = (array) json_decode((string) @file_get_contents(get_template_directory() . '/data/demo.json'), true); }
-function incc($k) { $o = get_option('incc', []); return $o[$k] ?? (incc_defaults()[$k] ?? ''); }
+function incc($k) { $o = get_option('incc', []); return apply_filters('incc_value', $o[$k] ?? (incc_defaults()[$k] ?? ''), $k); }
 function incc_lines($k) { return array_values(array_filter(array_map('trim', preg_split('/\r?\n/', (string) incc($k))), 'strlen')); }
 function incc_pairs($k) { return array_map(fn($l) => array_map('trim', explode('|', "$l|", 3)), incc_lines($k)); }
 /** The three brand colours in use, from the preset or the custom fields. */
@@ -118,6 +145,8 @@ function incc_clean($type, $v) {
 		case 'color': return sanitize_hex_color($v) ?: '';
 		case 'url': return esc_url_raw(trim($v));
 		case 'html': return wp_kses_post($v);
+		case 'code': return current_user_can('unfiltered_html') ? trim($v) : '';
+		case 'date': return preg_match('/^\d{4}-\d{2}-\d{2}$/', $v) ? $v : '';
 		case 'area': case 'lines': return sanitize_textarea_field($v);
 		default: return sanitize_text_field($v);
 	}
@@ -156,7 +185,8 @@ function incc_field($k, $f, $v, $name) {
 				echo '<b>' . esc_html($pv[0]) . '</b></label>';
 			}
 			echo '</div>'; break;
-		case 'color': case 'number': case 'url': echo "<input type='" . ($f[1] === 'url' ? 'url' : $f[1]) . "' id='$id' name='$n' value='" . esc_attr($v) . "'>"; break;
+		case 'code': echo "<textarea id='$id' name='$n' rows='6' class='code' spellcheck='false'>" . esc_textarea($v) . '</textarea>'; break;
+		case 'color': case 'number': case 'url': case 'date': echo "<input type='" . ($f[1] === 'url' ? 'url' : $f[1]) . "' id='$id' name='$n' value='" . esc_attr($v) . "'>"; break;
 		case 'image': case 'file':
 			$u = incc_url($v, 'medium');
 			echo "<div class='pick' data-t='{$f[1]}'><input type='hidden' id='$id' name='$n' value='" . esc_attr($v) . "'><div class='pv'>" . ($u ? ($f[1] === 'image' ? '<img src="' . esc_url($u) . '" alt="">' : '<a href="' . esc_url($u) . '" target="_blank">' . esc_html(basename($u)) . '</a>') : '') . "</div><button type='button' class='button ch'>Choose</button> <button type='button' class='button-link rm'>Remove</button></div>"; break;
@@ -165,7 +195,7 @@ function incc_field($k, $f, $v, $name) {
 	if (!empty($f[2])) echo '<p class="description">' . esc_html($f[2]) . '</p>';
 }
 function incc_admin_head($title) {
-	echo '<div class="wrap incc"><div class="incc-top"><div><h1>' . esc_html($title) . '</h1><p>Innovative NextGen – Corporate <span>v' . esc_html(INCC_VER) . '</span></p></div><a class="button" href="' . esc_url(home_url('/')) . '" target="_blank">View website</a></div><hr class="wp-header-end">';
+	echo '<div class="wrap incc"><div class="incc-top"><div><h1>' . esc_html($title) . '</h1><p>' . esc_html(wp_get_theme(get_template())->get('Name')) . ' <span>v' . esc_html(INCC_VER) . '</span></p></div><a class="button" href="' . esc_url(home_url('/')) . '" target="_blank">View website</a></div><hr class="wp-header-end">';
 }
 function incc_settings_page() {
 	$s = incc_schema(); $tab = sanitize_key($_GET['tab'] ?? 'general'); if (!isset($s[$tab])) $tab = 'general';

@@ -1,0 +1,352 @@
+# Copyright (C) 2026 Innovative NextGen
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Innovative NextGen - Corporate 1.0.0\n"
+"Report-Msgid-Bugs-To: https://innovativenextgen.com/support/\n"
+"POT-Creation-Date: 2026-12-18 10:45+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Innovative NextGen\n"
+"X-Domain: inc-corporate\n"
+
+#: 404.php:2
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:2
+msgid "The page you opened is not here. It may have moved."
+msgstr ""
+
+#: footer.php:9
+msgid "Last Updated"
+msgstr ""
+
+#: footer.php:10
+msgid "Visitors"
+msgstr ""
+
+#: footer.php:12
+msgid "Quick links"
+msgstr ""
+
+#: footer.php:12
+msgid "Contact"
+msgstr ""
+
+#: footer.php:16
+msgid "Back to top"
+msgstr ""
+
+#: header.php:12
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:19
+msgid "Main"
+msgstr ""
+
+#: header.php:19
+msgid "Close menu"
+msgstr ""
+
+#: header.php:19
+msgid "Back"
+msgstr ""
+
+#: header.php:20 header.php:23 header.php:23
+msgid "Search"
+msgstr ""
+
+#: header.php:20
+msgid "Light or dark mode"
+msgstr ""
+
+#: header.php:20
+msgid "Light / Dark"
+msgstr ""
+
+#: header.php:20
+msgid "Language"
+msgstr ""
+
+#: header.php:22
+msgid "Open menu"
+msgstr ""
+
+#: header.php:23
+msgid "Search the website ..."
+msgstr ""
+
+#: inc/blocks.php:35
+msgid "Add the first one"
+msgstr ""
+
+#: inc/blocks.php:39
+msgid "Slides"
+msgstr ""
+
+#: inc/blocks.php:52
+msgid "Profile of %s"
+msgstr ""
+
+#: inc/blocks.php:52
+msgid "View profile"
+msgstr ""
+
+#: inc/blocks.php:74
+msgid "Model"
+msgstr ""
+
+#: inc/blocks.php:96
+msgid "Search by name, area or city"
+msgstr ""
+
+#: inc/blocks.php:96
+msgid "Search locations"
+msgstr ""
+
+#: inc/blocks.php:96
+msgid "Nothing found."
+msgstr ""
+
+#: inc/blocks.php:99
+msgid "Name"
+msgstr ""
+
+#: inc/blocks.php:99
+msgid "Address"
+msgstr ""
+
+#: inc/blocks.php:99 inc/extras.php:103
+msgid "Phone"
+msgstr ""
+
+#: inc/blocks.php:99
+msgid "City"
+msgstr ""
+
+#: inc/blocks.php:109
+msgid "Play video"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Your Name"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Enter your name"
+msgstr ""
+
+#: inc/blocks.php:117 inc/extras.php:103
+msgid "Email"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Type your email address"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Subject"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Enter a subject for your message"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Message"
+msgstr ""
+
+#: inc/blocks.php:117
+msgid "Write your message"
+msgstr ""
+
+#: inc/blocks.php:121
+msgid "Phone:"
+msgstr ""
+
+#: inc/blocks.php:121
+msgid "Fax:"
+msgstr ""
+
+#: inc/extras.php:59
+msgid "Learn more"
+msgstr ""
+
+#: inc/extras.php:75
+msgid "Previous"
+msgstr ""
+
+#: inc/extras.php:75
+msgid "Next"
+msgstr ""
+
+#: inc/extras.php:93
+msgid "There are no open positions right now. You are welcome to send a general application below."
+msgstr ""
+
+#: inc/extras.php:97
+msgid "Details"
+msgstr ""
+
+#: inc/extras.php:97
+msgid "Apply before"
+msgstr ""
+
+#: inc/extras.php:101 inc/extras.php:136
+msgid "General application"
+msgstr ""
+
+#: inc/extras.php:102
+msgid "CV / Resume (PDF or Word, up to 5 MB)"
+msgstr ""
+
+#: inc/extras.php:102
+msgid "optional"
+msgstr ""
+
+#: inc/extras.php:103
+msgid "Apply now"
+msgstr ""
+
+#: inc/extras.php:103
+msgid "Position"
+msgstr ""
+
+#: inc/extras.php:103
+msgid "Full name"
+msgstr ""
+
+#: inc/extras.php:103
+msgid "Cover letter (optional)"
+msgstr ""
+
+#: inc/extras.php:103
+msgid "Send application"
+msgstr ""
+
+#: inc/extras.php:120
+msgid "Too many applications. Please try again in an hour."
+msgstr ""
+
+#: inc/extras.php:122 inc/forms.php:12 assets/js (messages)
+msgid "Please fill in all the fields."
+msgstr ""
+
+#: inc/extras.php:123 inc/forms.php:13 assets/js (messages)
+msgid "Please enter a correct email address."
+msgstr ""
+
+#: inc/extras.php:127 assets/js (messages)
+msgid "The CV must be smaller than 5 MB."
+msgstr ""
+
+#: inc/extras.php:131
+msgid "Please send the CV as a PDF or Word file."
+msgstr ""
+
+#: inc/extras.php:133
+msgid "The CV could not be saved. Please try again."
+msgstr ""
+
+#: inc/extras.php:134 assets/js (messages)
+msgid "Please add your CV."
+msgstr ""
+
+#: inc/extras.php:148
+msgid "CV:"
+msgstr ""
+
+#: inc/extras.php:148
+msgid "Download CV"
+msgstr ""
+
+#: inc/extras.php:149
+msgid "Reply by email"
+msgstr ""
+
+#: inc/forms.php:7
+msgid "The form is closed."
+msgstr ""
+
+#: inc/forms.php:10
+msgid "Too many messages. Please try again in an hour, or call us."
+msgstr ""
+
+#: inc/forms.php:14
+msgid "The message is too long."
+msgstr ""
+
+#: inc/forms.php:19
+msgid "The message could not be sent. Please call us."
+msgstr ""
+
+#: inc/render.php:38
+msgid "Home"
+msgstr ""
+
+#: inc/render.php:40
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/site.php:16
+msgid "Days"
+msgstr ""
+
+#: inc/site.php:16
+msgid "Hours"
+msgstr ""
+
+#: inc/site.php:16
+msgid "Minutes"
+msgstr ""
+
+#: inc/site.php:16
+msgid "Seconds"
+msgstr ""
+
+#: inc/site.php:31
+msgid "Cookie notice"
+msgstr ""
+
+#: inc/site.php:37
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: index.php:3
+msgid "Nothing published yet."
+msgstr ""
+
+#: search.php:2
+msgid "Nothing found. Try a shorter or different word."
+msgstr ""
+
+#: assets/js (messages)
+msgid "No connection. Please try again."
+msgstr ""
+
+#: assets/js (messages)
+msgid "Preview: the form is correct. It sends email on the live website."
+msgstr ""
+
+#: assets/js (messages)
+msgid "Sending..."
+msgstr ""
+
+#: assets/js (messages)
+msgid "Sending…"
+msgstr ""
+
+#: assets/js (messages)
+msgid "The application could not be sent."
+msgstr ""
+
+#: assets/js (messages)
+msgid "The message could not be sent."
+msgstr ""
+
+#: assets/js (messages)
+msgid "This is a demo preview. On your website the application is sent to you by email."
+msgstr ""

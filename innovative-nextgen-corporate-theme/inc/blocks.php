@@ -6,7 +6,7 @@ defined('ABSPATH') || exit;
  */
 function incc_blocks() {
 	$terms = fn($tax) => ['' => 'All'] + wp_list_pluck(get_terms(['taxonomy' => $tax, 'hide_empty' => false]) ?: [], 'name', 'slug');
-	return [
+	return apply_filters('incc_blocks', [
 		'slider' => ['Hero Slider', 'images-alt2', ['height' => ['string', 'full', 'Height', 'select', ['full' => 'Full screen', 'large' => 'Large', 'medium' => 'Medium']]], 'incc_b_slider'],
 		'team' => ['Team', 'groups', ['title' => ['string', 'Our Team', 'Heading', 'text'], 'columns' => ['string', '4', 'Columns', 'select', ['3' => '3', '4' => '4']], 'bg' => ['string', '', 'Background', 'select', ['' => 'Light grey', 'w' => 'White']]], 'incc_b_team'],
 		'partners' => ['Partners', 'building', ['title' => ['string', 'Our Partners', 'Heading', 'text'], 'style' => ['string', 'cards', 'Style', 'select', ['cards' => 'Cards with text', 'logos' => 'Logos only']], 'bg' => ['string', '', 'Background', 'select', ['' => 'Light grey', 'w' => 'White']]], 'incc_b_partners'],
@@ -15,7 +15,7 @@ function incc_blocks() {
 		'locations' => ['Locations', 'location', ['title' => ['string', 'Find a Dealer', 'Heading', 'text'], 'region' => ['string', '', 'Region', 'select', $terms('incc_region')], 'tabs' => ['boolean', true, 'Region tabs', 'toggle'], 'bg' => ['string', 'w', 'Background', 'select', ['' => 'Light grey', 'w' => 'White']]], 'incc_b_locations'],
 		'gallery' => ['Gallery', 'format-gallery', ['group' => ['string', '', 'Group', 'select', $terms('incc_album_cat')]], 'incc_b_gallery'],
 		'contact' => ['Contact', 'email-alt', ['title' => ['string', 'Contact Info', 'Heading', 'text'], 'form' => ['boolean', true, 'Show the form', 'toggle'], 'info' => ['boolean', true, 'Show the address box', 'toggle']], 'incc_b_contact'],
-	];
+	]);
 }
 add_action('init', function () {
 	$u = get_template_directory_uri(); $d = get_template_directory();
@@ -32,11 +32,11 @@ add_action('init', function () {
 add_filter('block_categories_all', fn($c) => array_merge([['slug' => 'incc', 'title' => 'Innovative NextGen']], $c));
 
 function incc_sec($bg, $inner, $id = '') { return '<section class="sec incc-sec' . ($bg === 'w' ? ' w' : '') . '"' . ($id ? ' id="' . esc_attr($id) . '"' : '') . '><div class="container">' . $inner . '</div></section>'; }
-function incc_empty($what, $type) { return current_user_can('edit_pages') ? '<p class="c incc-empty">No ' . esc_html($what) . ' yet. <a href="' . esc_url(admin_url("post-new.php?post_type=$type")) . '">Add the first one</a></p>' : ''; }
+function incc_empty($what, $type) { return current_user_can('edit_pages') ? '<p class="c incc-empty">No ' . esc_html($what) . ' yet. <a href="' . esc_url(admin_url("post-new.php?post_type=$type")) . '">' . esc_html__('Add the first one', 'inc-corporate') . '</a></p>' : ''; }
 
 function incc_b_slider($a) {
 	$s = incc_items('incc_slide'); if (!$s) return incc_empty('slides', 'incc_slide');
-	$o = '<div class="sld sh-' . esc_attr($a['height']) . ' alignfull" data-s="6" role="region" aria-label="Slides">' . incc_pen_type('incc_slide');
+	$o = '<div class="sld sh-' . esc_attr($a['height']) . ' alignfull" data-s="6" role="region" aria-label="' . esc_attr__('Slides', 'inc-corporate') . '">' . incc_pen_type('incc_slide');
 	foreach ($s as $i => $p) {
 		$op = (int) $p->opacity;
 		$o .= '<div class="sl' . ($i ? '' : ' on') . '">' . incc_img($p->image, 'full', ['loading' => $i ? 'lazy' : 'eager', 'alt' => '', 'sizes' => '100vw'] + (isset(['left' => 1, 'right' => 1][$p->focus]) ? ['style' => 'object-position:' . ['left' => '15%', 'right' => '80%'][$p->focus] . ' 50%'] : []) + ($i ? [] : ['fetchpriority' => 'high']))
@@ -49,7 +49,7 @@ function incc_b_slider($a) {
 function incc_b_team($a) {
 	$l = incc_items('incc_team'); if (!$l) return incc_sec($a['bg'], incc_empty('team members', 'incc_team'));
 	$o = incc_pen_type('incc_team') . incc_h($a['title'], 'h2', 'c lb') . '<div class="teams c' . (int) $a['columns'] . '">';
-	foreach ($l as $p) $o .= '<article class="team"><button type="button" aria-haspopup="dialog" aria-label="' . esc_attr("Profile of $p->post_title") . '"><span class="ph">' . incc_img($p->image, 'incc_card', ['alt' => $p->post_title, 'sizes' => '(max-width:767px) 46vw, 270px']) . '</span><span class="nm">' . esc_html($p->post_title) . '</span><span class="ps">' . esc_html($p->position) . '</span>' . ($p->bio ? '<span class="mo">View profile' . incc_ic('arrow') . '</span>' : '') . '</button><div class="bio" hidden>' . incc_p($p->bio) . '</div></article>';
+	foreach ($l as $p) $o .= '<article class="team"><button type="button" aria-haspopup="dialog" aria-label="' . esc_attr(sprintf(__('Profile of %s', 'inc-corporate'), $p->post_title)) . '"><span class="ph">' . incc_img($p->image, 'incc_card', ['alt' => $p->post_title, 'sizes' => '(max-width:767px) 46vw, 270px']) . '</span><span class="nm">' . esc_html($p->post_title) . '</span><span class="ps">' . esc_html($p->position) . '</span>' . ($p->bio ? '<span class="mo">' . esc_html__('View profile', 'inc-corporate') . incc_ic('arrow') . '</span>' : '') . '</button><div class="bio" hidden>' . incc_p($p->bio) . '</div></article>';
 	return incc_sec($a['bg'], $o . '</div>', 'team');
 }
 function incc_b_partners($a) {
@@ -71,7 +71,7 @@ function incc_b_documents($a) {
 function incc_b_products($a) {
 	$b = incc_items('incc_product'); $cols = array_slice(incc_lines('p_cols'), 0, 6);
 	if (!$b) return incc_sec($a['bg'], incc_h($a['title'], 'h2', 'c lb') . incc_empty('products', 'incc_product'));
-	$o = incc_pen_type('incc_product') . incc_h($a['title'], 'h2', 'c lb') . '<div class="tw spec" tabindex="0" role="region" aria-label="' . esc_attr($a['title']) . '"><table><thead><tr><th scope="col">Model</th>';
+	$o = incc_pen_type('incc_product') . incc_h($a['title'], 'h2', 'c lb') . '<div class="tw spec" tabindex="0" role="region" aria-label="' . esc_attr($a['title']) . '"><table><thead><tr><th scope="col">' . esc_html__('Model', 'inc-corporate') . '</th>';
 	foreach ($cols as $h) $o .= '<th scope="col">' . esc_html($h) . '</th>';
 	$o .= '</tr></thead><tbody>'; $n = count($b); $merge = incc('p_merge');
 	for ($i = 0; $i < $n; $i++) {
@@ -93,10 +93,10 @@ function incc_b_locations($a) {
 	$all = incc_items('incc_location'); if (!$all) return incc_sec($a['bg'], $o . incc_empty('locations', 'incc_location'));
 	$o .= '<div class="locs">';
 	if (count($terms) > 1 && $a['tabs']) { $o .= '<div class="ltabs" role="tablist">'; foreach ($terms as $i => $t) $o .= '<button role="tab" aria-selected="' . ($i ? 'false' : 'true') . '" data-r="' . esc_attr($t->slug) . '">' . esc_html($t->name) . ' <small>' . (int) $t->count . '</small></button>'; $o .= '</div>'; }
-	$o .= '<p class="filt"><input type="search" placeholder="Search by name, area or city" aria-label="Search locations"><span hidden>Nothing found.</span></p>';
+	$o .= '<p class="filt"><input type="search" placeholder="' . esc_attr__('Search by name, area or city', 'inc-corporate') . '" aria-label="' . esc_attr__('Search locations', 'inc-corporate') . '"><span hidden>' . esc_html__('Nothing found.', 'inc-corporate') . '</span></p>';
 	$rows = [];
 	foreach ($all as $p) { $rg = wp_get_post_terms($p->ID, 'incc_region', ['fields' => 'slugs']); if ($a['region'] && !in_array($a['region'], $rg, true)) continue; $rows[] = [$p, $rg]; }
-	$o .= '<div class="dtw"><table class="dt"><thead><tr><th scope="col">Name</th><th scope="col">Address</th><th scope="col">Phone</th><th scope="col">City</th></tr></thead><tbody>';
+	$o .= '<div class="dtw"><table class="dt"><thead><tr><th scope="col">' . esc_html__('Name', 'inc-corporate') . '</th><th scope="col">' . esc_html__('Address', 'inc-corporate') . '</th><th scope="col">' . esc_html__('Phone', 'inc-corporate') . '</th><th scope="col">' . esc_html__('City', 'inc-corporate') . '</th></tr></thead><tbody>';
 	foreach ($rows as [$p, $rg]) $o .= '<tr data-r="' . esc_attr(implode(' ', $rg)) . '"><td data-l="Name"><span>' . esc_html($p->post_title) . '</span></td><td data-l="Address"' . ($p->address ? '' : ' class="nil"') . '><span>' . esc_html($p->address) . '</span></td><td data-l="Phone"' . ($p->phone ? '' : ' class="nil"') . '><span>' . incc_link($p->phone) . '</span></td><td data-l="City"' . ($p->city ? '' : ' class="nil"') . '><span>' . esc_html($p->city) . '</span></td></tr>';
 	return incc_sec($a['bg'], $o . '</tbody></table></div></div>');
 }
@@ -106,7 +106,7 @@ function incc_b_gallery($a) {
 	foreach ($l as $i => $p) {
 		$im = array_filter((array) $p->images); $vid = $p->video && preg_match('#(?:v=|youtu\.be/|embed/|shorts/)([\w-]{6,})#', $p->video, $m) ? $m[1] : '';
 		$x = incc_pen(admin_url("post.php?post=$p->ID&action=edit")) . incc_h($p->post_title, 'h2', 'lb s');
-		if ($vid) $x .= '<button class="yt" data-v="' . esc_attr($vid) . '" aria-label="Play video"><img src="https://i.ytimg.com/vi/' . esc_attr($vid) . '/hqdefault.jpg" alt="' . esc_attr($p->post_title) . ' video" loading="lazy"><i></i></button>';
+		if ($vid) $x .= '<button class="yt" data-v="' . esc_attr($vid) . '" aria-label="' . esc_attr__('Play video', 'inc-corporate') . '"><img src="https://i.ytimg.com/vi/' . esc_attr($vid) . '/hqdefault.jpg" alt="' . esc_attr($p->post_title) . ' video" loading="lazy"><i></i></button>';
 		if ($im) { $x .= '<div class="gal">'; foreach ($im as $g) $x .= '<a class="' . ($g[1] > 1 ? 'w2 ' : '') . ($g[2] > 1 ? 'h2' : '') . '" href="' . esc_url(incc_url($g[0], '2048x2048')) . '">' . incc_img($g[0], $g[1] > 1 || $g[2] > 1 ? 'large' : 'incc_tile', ['alt' => $p->post_title, 'sizes' => $g[1] > 1 ? '(max-width:767px) 100vw, 565px' : '(max-width:767px) 50vw, 280px']) . '</a>'; $x .= '</div>'; }
 		$o .= incc_sec($i % 2 ? 'w' : '', $x);
 	}
@@ -114,11 +114,11 @@ function incc_b_gallery($a) {
 }
 function incc_b_contact($a) {
 	$o = '<div class="ctc' . ($a['form'] && incc('form_on') && $a['info'] ? '' : ' one') . '">' . incc_pen_tab('contact');
-	if ($a['form'] && incc('form_on')) $o .= '<form class="form" id="cform" novalidate><div class="f"><label for="cn">Your Name</label><input id="cn" name="name" autocomplete="name" placeholder="Enter your name" required></div><div class="f"><label for="ce">Email</label><input id="ce" name="email" type="email" autocomplete="email" placeholder="Type your email address" required></div><div class="f full"><label for="cs">Subject</label><input id="cs" name="subject" placeholder="Enter a subject for your message" required></div><div class="f full"><label for="cm">Message</label><textarea id="cm" name="message" rows="6" placeholder="Write your message" required></textarea></div><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn full">' . esc_html(incc('form_btn')) . '</button><p class="msg" role="status" aria-live="polite"></p></form>';
+	if ($a['form'] && incc('form_on')) $o .= '<form class="form" id="cform" novalidate><div class="f"><label for="cn">' . esc_html__('Your Name', 'inc-corporate') . '</label><input id="cn" name="name" autocomplete="name" placeholder="' . esc_attr__('Enter your name', 'inc-corporate') . '" required></div><div class="f"><label for="ce">' . esc_html__('Email', 'inc-corporate') . '</label><input id="ce" name="email" type="email" autocomplete="email" placeholder="' . esc_attr__('Type your email address', 'inc-corporate') . '" required></div><div class="f full"><label for="cs">' . esc_html__('Subject', 'inc-corporate') . '</label><input id="cs" name="subject" placeholder="' . esc_attr__('Enter a subject for your message', 'inc-corporate') . '" required></div><div class="f full"><label for="cm">' . esc_html__('Message', 'inc-corporate') . '</label><textarea id="cm" name="message" rows="6" placeholder="' . esc_attr__('Write your message', 'inc-corporate') . '" required></textarea></div><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn full">' . esc_html(incc('form_btn')) . '</button><p class="msg" role="status" aria-live="polite"></p></form>';
 	if ($a['info']) {
 		$o .= '<address class="info">' . incc_h($a['title'], 'h2', 's');
 		if (incc('co_address')) $o .= '<p class="a">' . incc_ic('pin') . '<span>' . esc_html(incc('co_address')) . '</span></p>';
-		if (incc('co_phone') || incc('co_fax')) $o .= '<p>' . incc_ic('phone') . '<span>' . (incc('co_phone') ? '<b>Phone:</b> ' . incc_link(incc('co_phone')) : '') . (incc('co_fax') ? '<br><b>Fax:</b> ' . esc_html(incc('co_fax')) : '') . '</span></p>';
+		if (incc('co_phone') || incc('co_fax')) $o .= '<p>' . incc_ic('phone') . '<span>' . (incc('co_phone') ? '<b>' . esc_html__('Phone:', 'inc-corporate') . '</b> ' . incc_link(incc('co_phone')) : '') . (incc('co_fax') ? '<br><b>' . esc_html__('Fax:', 'inc-corporate') . '</b> ' . esc_html(incc('co_fax')) : '') . '</span></p>';
 		if (incc('co_email')) $o .= '<p>' . incc_ic('mail') . '<span>' . incc_link(incc('co_email')) . '</span></p>';
 		if (incc('co_hours')) $o .= '<p>' . incc_ic('clock') . '<span>' . esc_html(incc('co_hours')) . '</span></p>';
 		$o .= '</address>';

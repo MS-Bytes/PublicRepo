@@ -3,7 +3,7 @@ defined('ABSPATH') || exit;
 /** Lists staff manage. type => [plural, singular, icon, title label, fields] */
 function incc_types() {
 	static $t; if ($t) return $t;
-	return $t = [
+	return $t = apply_filters('incc_types', [
 	'incc_slide' => ['Slider', 'Slide', 'images-alt2', 'Heading (<strong> makes a word bold)', ['text' => ['Second line', 'text'], 'image' => ['Picture', 'image', 'Best size: 1920 x 1080.'], 'btn' => ['Button text (optional)', 'text'], 'btn_url' => ['Button link', 'text'], 'color' => ['Tint colour', 'color'], 'opacity' => ['Tint strength (0 to 100)', 'number', '0 = no tint.'], 'focus' => ['Picture focus on phones', 'select', 'Phones show only part of a wide picture. Pick the side that must stay visible.', ['' => 'Middle', 'left' => 'Left side', 'right' => 'Right side']]]],
 	'incc_team' => ['Team', 'Team member', 'groups', 'Name', ['position' => ['Position', 'text'], 'image' => ['Photo', 'image', 'Best size: 540 x 720 (portrait).'], 'bio' => ['Profile', 'area'], 'linkedin' => ['LinkedIn (optional)', 'url'], 'email' => ['Email (optional)', 'text']]],
 	'incc_partner' => ['Partners', 'Partner', 'building', 'Company name', ['text' => ['Text', 'html'], 'image' => ['Logo', 'image'], 'url' => ['Website (optional)', 'url']]],
@@ -11,7 +11,7 @@ function incc_types() {
 	'incc_product' => ['Products', 'Product', 'products', 'Model / name', ['c1' => ['Column 1', 'text'], 'c2' => ['Column 2', 'text'], 'c3' => ['Column 3', 'text'], 'c4' => ['Column 4', 'text'], 'c5' => ['Column 5', 'text'], 'c6' => ['Column 6', 'text'], 'image' => ['Photo (optional)', 'image', 'Opens when a visitor clicks the name.']]],
 	'incc_location' => ['Locations', 'Location', 'location', 'Name (dealer, branch or office)', ['address' => ['Address', 'text'], 'phone' => ['Phone', 'text', 'More than one number: put a comma between them.'], 'city' => ['City', 'text'], 'email' => ['Email (optional)', 'text']]],
 	'incc_album' => ['Gallery', 'Album', 'format-gallery', 'Album title', ['images' => ['Photos', 'photos', 'Drag to change the order.'], 'video' => ['YouTube link (optional)', 'url']]],
-	];
+	]);
 }
 add_action('init', function () {
 	$pos = 4;

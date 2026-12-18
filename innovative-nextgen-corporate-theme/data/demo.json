@@ -21,6 +21,9 @@
 "co_email": "info@example.com",
 "co_hours": "Monday to Friday, 9:00 am to 6:00 pm",
 "ftr_about": "Apex Industries makes reliable industrial and energy products, backed by a nationwide dealer network.",
+"wa_on": "1",
+"wa_number": "13035550100",
+"wa_text": "Hello, I would like to know more about your products.",
 "hdr_btn": "Get a Quote",
 "hdr_btn_url": "/contact/",
 "p_cols": "Size (L x W x H)\nCapacity\nWeight\nType"
@@ -435,13 +438,138 @@
 ]
 ]
 }
+],
+"incc_service": [
+{
+"title": "Custom Manufacturing",
+"icon": "factory",
+"text": "Products built to your drawings and standards, from small batches to full production runs.",
+"image": "2026/12/apex-gallery-2.jpg",
+"url": "/services/"
+},
+{
+"title": "Engineering & Design",
+"icon": "cog",
+"text": "Our engineers help you design parts that are stronger, lighter and easier to make.",
+"image": "2026/12/apex-gallery-6.jpg",
+"url": "/services/"
+},
+{
+"title": "Quality Testing",
+"icon": "shield",
+"text": "Every product is checked in our own lab against national and international standards.",
+"image": "2026/12/apex-gallery-8.jpg",
+"url": "/services/"
+},
+{
+"title": "Logistics & Delivery",
+"icon": "truck",
+"text": "Nationwide delivery from our distribution centre, with real-time tracking for every order.",
+"image": "2026/12/apex-gallery-7.jpg",
+"url": "/services/"
+},
+{
+"title": "Energy Solutions",
+"icon": "bolt",
+"text": "Reliable power products and storage systems for factories, fleets and buildings.",
+"image": "2026/12/apex-slide-1.jpg",
+"url": "/services/"
+},
+{
+"title": "After-Sales Support",
+"icon": "headset",
+"text": "A dedicated support team and dealer network ready to help when you need it.",
+"image": "2026/12/apex-gallery-3.jpg",
+"url": "/services/"
+}
+],
+"incc_testimonial": [
+{
+"title": "Michael Turner",
+"role": "Operations Manager, Westfield Logistics",
+"quote": "Apex delivered exactly what they promised, on time and within budget. Their team understood our needs from day one.",
+"rating": "5"
+},
+{
+"title": "Jennifer Collins",
+"role": "Purchasing Director, Summit Builders",
+"quote": "We have worked with Apex for over eight years. The product quality is consistent and their support team is always quick to respond.",
+"rating": "5"
+},
+{
+"title": "Robert Alvarez",
+"role": "Plant Manager, Riverside Foods",
+"quote": "Switching to Apex cut our downtime by almost a third. Their engineers helped us choose the right products for every line.",
+"rating": "5"
+},
+{
+"title": "Karen Mitchell",
+"role": "CEO, Brightline Energy",
+"quote": "A reliable partner with real expertise. Apex helped us scale our energy storage projects across three states.",
+"rating": "5"
+}
+],
+"incc_faq": [
+{
+"title": "What industries do you serve?",
+"answer": "We work with manufacturing, construction, energy, logistics, food processing and many other industries across the United States."
+},
+{
+"title": "Can you make products to our own design?",
+"answer": "Yes. Our engineering team can work from your drawings or help you develop a new design, then produce small batches or full runs."
+},
+{
+"title": "How long does delivery take?",
+"answer": "Most standard products ship within 3–5 business days. Custom orders usually take 2–6 weeks, depending on size and complexity."
+},
+{
+"title": "Do your products come with a warranty?",
+"answer": "Yes. All our products carry a manufacturer's warranty. The period depends on the product and is listed in each product sheet."
+},
+{
+"title": "How can I become a dealer?",
+"answer": "Send us a message through the contact page with your company details. Our sales team will contact you within two business days."
+},
+{
+"title": "Do you offer support after the sale?",
+"answer": "Yes. Our support team and dealer network help with installation questions, maintenance and replacements."
+}
+],
+"incc_job": [
+{
+"title": "Production Supervisor",
+"dept": "Operations",
+"location": "Denver, CO",
+"type": "Full-time",
+"salary": "$65,000 – $78,000 a year",
+"summary": "Lead a team of 20 on our main production line and keep safety, quality and output on target.",
+"details": "<h4>What you will do</h4><ul><li>Plan and manage daily production on your shift</li><li>Train and coach team members</li><li>Track quality and safety and fix problems quickly</li></ul><h4>What you need</h4><ul><li>3+ years in a manufacturing supervisor role</li><li>Good knowledge of lean manufacturing</li><li>Clear communication and leadership skills</li></ul>"
+},
+{
+"title": "Mechanical Design Engineer",
+"dept": "Engineering",
+"location": "Denver, CO (hybrid)",
+"type": "Full-time",
+"salary": "$85,000 – $105,000 a year",
+"summary": "Design new products and improve existing ones with our engineering team and customers.",
+"details": "<h4>What you will do</h4><ul><li>Create 3D models and drawings in SolidWorks</li><li>Work with customers on custom designs</li><li>Support testing and production start-up</li></ul><h4>What you need</h4><ul><li>Degree in mechanical engineering</li><li>2+ years of product design experience</li><li>Knowledge of GD&amp;T and manufacturing methods</li></ul>"
+},
+{
+"title": "Inside Sales Representative",
+"dept": "Sales",
+"location": "Chicago, IL",
+"type": "Full-time",
+"salary": "$50,000 a year + commission",
+"summary": "Help dealers and business customers choose the right products and grow their orders.",
+"details": "<h4>What you will do</h4><ul><li>Answer customer calls and quote requests</li><li>Follow up on leads and build long-term relationships</li><li>Work with the logistics team on delivery</li></ul><h4>What you need</h4><ul><li>1+ year in B2B sales or customer service</li><li>Friendly, organised and good with numbers</li></ul>"
+}
 ]
 },
 "pages": [
 {
 "slug": "home",
 "title": "Home",
-"content": "<!-- wp:incc/slider /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band intro\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band intro\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:paragraph {\"className\":\"kicker\"} -->\n<p class=\"kicker\">Welcome to</p>\n<!-- /wp:paragraph --><!-- wp:heading {\"className\":\"big\"} -->\n<h2 class=\"wp-block-heading big\">Apex Industries Ltd.</h2>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Apex Industries is a leading manufacturer of industrial and energy products, serving customers across the United States for more than 25 years. Our plants combine modern machinery, skilled people and strict quality control to deliver products our customers can rely on.</p>\n<!-- /wp:paragraph --><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/about/\">About the company</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:image {\"id\":\"{{id:2026/12/apex-about.jpg}}\",\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"{{url:2026/12/apex-about.jpg}}\" alt=\"Apex Industries head office\" class=\"wp-image-{{id:2026/12/apex-about.jpg}}\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band w\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band w\"><!-- wp:heading {\"className\":\"c\"} -->\n<h2 class=\"wp-block-heading c\">Why customers choose us</h2>\n<!-- /wp:heading --><!-- wp:columns {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-top\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">★</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Proven quality</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Every product is tested at each stage, from raw material to final packing.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">⚙</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Modern plants</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Automated lines and trained engineers keep output steady and precise.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">✓</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Nationwide support</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>A wide dealer network means help is never far from our customers.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/partners {\"title\":\"Trusted by\",\"style\":\"logos\"} /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band cta\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band cta\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ready to work with us?</h2>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Talk to our team about products, dealership or partnership.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Contact us</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->",
+"content": "<!-- wp:incc/slider /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band intro\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band intro\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:paragraph {\"className\":\"kicker\"} -->\n<p class=\"kicker\">Welcome to</p>\n<!-- /wp:paragraph --><!-- wp:heading {\"className\":\"big\"} -->\n<h2 class=\"wp-block-heading big\">Apex Industries Ltd.</h2>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Apex Industries is a leading manufacturer of industrial and energy products, serving customers across the United States for more than 25 years. Our plants combine modern machinery, skilled people and strict quality control to deliver products our customers can rely on.</p>\n<!-- /wp:paragraph --><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/about/\">About the company</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:image {\"id\":\"{{id:2026/12/apex-about.jpg}}\",\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"{{url:2026/12/apex-about.jpg}}\" alt=\"Apex Industries head office\" class=\"wp-image-{{id:2026/12/apex-about.jpg}}\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/services {\"title\":\"What We Do\",\"intro\":\"From design to delivery, we support our customers at every step.\",\"limit\":\"6\",\"bg\":\"w\"} /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band w\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band w\"><!-- wp:heading {\"className\":\"c\"} -->\n<h2 class=\"wp-block-heading c\">Why customers choose us</h2>\n<!-- /wp:heading --><!-- wp:columns {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-top\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">★</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Proven quality</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Every product is tested at each stage, from raw material to final packing.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">⚙</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Modern plants</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Automated lines and trained engineers keep output steady and precise.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">✓</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Nationwide support</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>A wide dealer network means help is never far from our customers.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/testimonials {\"title\":\"What Our Clients Say\"} /-->\n\n<!-- wp:incc/partners {\"title\":\"Trusted by\",\"style\":\"logos\",\"bg\":\"w\"} /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band cta\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band cta\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ready to work with us?</h2>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Talk to our team about products, dealership or partnership.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Contact us</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->",
 "banner": {
 "show": ""
 }
@@ -450,6 +578,22 @@
 "slug": "about",
 "title": "About",
 "content": "<!-- wp:group {\"align\":\"full\",\"className\":\"band intro\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band intro\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:image {\"id\":\"{{id:2026/12/apex-about.jpg}}\",\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"{{url:2026/12/apex-about.jpg}}\" alt=\"Apex Industries head office\" class=\"wp-image-{{id:2026/12/apex-about.jpg}}\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:heading {\"level\":1,\"className\":\"big\"} -->\n<h1 class=\"wp-block-heading big\">About Apex Industries</h1>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Apex Industries is a leading manufacturer of industrial and energy products, serving customers across the United States for more than 25 years. Our plants combine modern machinery, skilled people and strict quality control to deliver products our customers can rely on.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Apex Industries Ltd. is registered under the Companies Act and operates three production plants and a national distribution centre.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band w\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band w\"><!-- wp:columns {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-top\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">◉</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Vision</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>To be the most trusted name in industrial products, known for quality and service.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">➤</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Mission</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>To deliver reliable products made by skilled people with the best available materials and technology.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">◆</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Values</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Integrity, safety, quality and respect for our customers, people and the environment.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/team {\"title\":\"Board of Directors & Management\"} /-->\n\n<!-- wp:incc/partners {\"title\":\"Associated Companies\",\"bg\":\"w\"} /-->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "services",
+"title": "Services",
+"content": "<!-- wp:group {\"align\":\"full\",\"className\":\"band top\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band top\"><!-- wp:heading {\"level\":1,\"className\":\"c\"} -->\n<h1 class=\"wp-block-heading c\">Our Services</h1>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"c lead\"} -->\n<p class=\"c lead\">Complete industrial solutions, from engineering and manufacturing to delivery and after-sales support.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/services {\"title\":\"\",\"style\":\"pics\",\"columns\":\"3\",\"bg\":\"w\"} /-->\n\n<!-- wp:incc/faq {\"title\":\"Frequently Asked Questions\"} /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band cta\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band cta\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Need a custom solution?</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Tell us what you need and our engineers will get back to you within one business day.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Contact our team</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "careers",
+"title": "Careers",
+"content": "<!-- wp:group {\"align\":\"full\",\"className\":\"band top\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band top\"><!-- wp:heading {\"level\":1,\"className\":\"c\"} -->\n<h1 class=\"wp-block-heading c\">Join Our Team</h1>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"c lead\"} -->\n<p class=\"c lead\">We are always looking for skilled, curious people who want to build things that last. See our open positions below, or send a general application.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">★</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Growth</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Training, mentoring and clear paths to grow your career.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">✓</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Benefits</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Health cover, paid time off and a retirement plan.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">⚙</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Modern workplace</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Safe, clean plants with the latest equipment.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/careers {\"title\":\"Open Positions\"} /-->",
 "banner": {
 "image": "2026/12/apex-banner.jpg"
 }
@@ -547,47 +691,59 @@
 {
 "id": 3,
 "parent": 0,
+"title": "Services",
+"url": "/services/"
+},
+{
+"id": 4,
+"parent": 0,
 "title": "Products",
 "url": "/products/"
 },
 {
-"id": 4,
+"id": 5,
 "parent": 0,
 "title": "Company",
 "url": "#"
 },
 {
-"id": 5,
-"parent": 4,
+"id": 6,
+"parent": 5,
 "title": "Our Team",
 "url": "/about/#team"
 },
 {
-"id": 6,
-"parent": 4,
+"id": 7,
+"parent": 5,
 "title": "Locations",
 "url": "/locations/"
 },
 {
-"id": 7,
-"parent": 4,
+"id": 8,
+"parent": 5,
 "title": "Gallery",
 "url": "/gallery/"
 },
 {
-"id": 8,
-"parent": 4,
+"id": 9,
+"parent": 5,
 "title": "Documents",
 "url": "/documents/"
 },
 {
-"id": 9,
+"id": 10,
+"parent": 5,
+"title": "Careers",
+"url": "/careers/"
+},
+{
+"id": 11,
 "parent": 0,
 "title": "News",
 "url": "/news/"
 },
 {
-"id": 10,
+"id": 12,
 "parent": 0,
 "title": "Contact",
 "url": "/contact/"
@@ -595,25 +751,31 @@
 ],
 "footer": [
 {
-"id": 11,
+"id": 21,
 "parent": 0,
 "title": "About",
 "url": "/about/"
 },
 {
-"id": 12,
+"id": 22,
 "parent": 0,
-"title": "Products",
-"url": "/products/"
+"title": "Services",
+"url": "/services/"
 },
 {
-"id": 13,
+"id": 23,
+"parent": 0,
+"title": "Careers",
+"url": "/careers/"
+},
+{
+"id": 24,
 "parent": 0,
 "title": "Privacy Policy",
 "url": "/privacy-policy/"
 },
 {
-"id": 14,
+"id": 25,
 "parent": 0,
 "title": "Disclaimer",
 "url": "/disclaimer/"
