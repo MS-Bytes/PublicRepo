@@ -1,0 +1,630 @@
+{
+"settings": {
+"logo": "2026/12/apex-logo-white.png",
+"logo_light": "2026/12/apex-logo-dark.png",
+"footer_logo": "2026/12/apex-logo-dark.png",
+"pre_image": "2026/12/apex-icon.png",
+"site_tagline": "Apex Industries Ltd.",
+"seo_desc": "Apex Industries Ltd. is a leading manufacturer of industrial and energy products in the United States.",
+"last_updated": "",
+"copyright": "Copyright © {year} Apex Industries Ltd. All rights reserved.",
+"dev_text": "Designed by",
+"dev_name": "Innovative NextGen",
+"dev_url": "https://innovativenextgen.com",
+"facebook": "#",
+"instagram": "#",
+"twitter": "#",
+"youtube": "#",
+"linkedin": "#",
+"co_address": "500 Commerce Drive, Denver, CO 80202",
+"co_phone": "(303) 555-0100",
+"co_email": "info@example.com",
+"co_hours": "Monday to Friday, 9:00 am to 6:00 pm",
+"ftr_about": "Apex Industries makes reliable industrial and energy products, backed by a nationwide dealer network.",
+"hdr_btn": "Get a Quote",
+"hdr_btn_url": "/contact/",
+"p_cols": "Size (L x W x H)\nCapacity\nWeight\nType"
+},
+"icon": "2026/12/apex-icon.png",
+"regions": [
+{
+"slug": "west",
+"name": "West"
+},
+{
+"slug": "central",
+"name": "Central"
+},
+{
+"slug": "east",
+"name": "East"
+},
+{
+"slug": "south",
+"name": "South"
+}
+],
+"doc_groups": [
+{
+"slug": "annual-reports",
+"name": "Annual Reports"
+},
+{
+"slug": "company-documents",
+"name": "Company Documents"
+}
+],
+"items": {
+"incc_slide": [
+{
+"title": "<strong>APEX</strong> INDUSTRIES LTD",
+"text": "Engineering quality products for a stronger tomorrow",
+"image": "2026/12/apex-slide-1.jpg",
+"btn": "Discover more",
+"btn_url": "/about/",
+"opacity": 0
+},
+{
+"title": "<strong>Modern</strong> Manufacturing",
+"text": "Automated plants, skilled people and strict quality control.",
+"image": "2026/12/apex-slide-2.jpg",
+"btn": "Our products",
+"btn_url": "/products/",
+"opacity": 0
+},
+{
+"title": "<strong>Quality</strong> Commitment",
+"text": "Products that meet or exceed our customers' expectations.",
+"image": "2026/12/apex-slide-3.jpg",
+"opacity": 0
+}
+],
+"incc_team": [
+{
+"title": "Robert Hayes",
+"position": "Chairman",
+"image": "2026/12/team-1.jpg",
+"bio": "Robert Hayes has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, he held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "Linda Carter",
+"position": "Chief Executive Officer",
+"image": "2026/12/team-2.jpg",
+"bio": "Linda Carter has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, she held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "Michael Grant",
+"position": "Director",
+"image": "2026/12/team-3.jpg",
+"bio": "Michael Grant has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, he held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "Sarah Mitchell",
+"position": "Director",
+"image": "2026/12/team-4.jpg",
+"bio": "Sarah Mitchell has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, she held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "David Lee",
+"position": "Director",
+"image": "2026/12/team-5.jpg",
+"bio": "David Lee has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, he held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "Emily Brooks",
+"position": "Independent Director",
+"image": "2026/12/team-6.jpg",
+"bio": "Emily Brooks has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, she held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "James Walker",
+"position": "Chief Financial Officer",
+"image": "2026/12/team-7.jpg",
+"bio": "James Walker has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, he held senior roles in operations and finance at leading industrial companies."
+},
+{
+"title": "Olivia Bennett",
+"position": "Company Secretary",
+"image": "2026/12/team-8.jpg",
+"bio": "Olivia Bennett has more than 20 years of experience in manufacturing and business leadership. Before joining Apex Industries, she held senior roles in operations and finance at leading industrial companies."
+}
+],
+"incc_partner": [
+{
+"title": "Nordline Logistics",
+"image": "2026/12/partner-1.png",
+"text": "Nordline handles nationwide transport and warehousing for Apex products, with same-week delivery to most states."
+},
+{
+"title": "Vertex Group",
+"image": "2026/12/partner-2.png",
+"text": "Vertex Group is our parent company, active in engineering, materials and industrial services."
+},
+{
+"title": "Helios Energy",
+"image": "2026/12/partner-3.png",
+"text": "Helios Energy supplies renewable power to our plants and partners with us on energy-storage products."
+},
+{
+"title": "Corecast Metals",
+"image": "2026/12/partner-4.png",
+"text": "Corecast Metals provides precision castings and components used across our product range."
+}
+],
+"incc_document": [
+{
+"title": "Annual Report 2026",
+"file": "2026/12/apex-annual-report-2026.pdf",
+"groups": [
+"annual-reports"
+]
+},
+{
+"title": "Annual Report 2025",
+"file": "2026/12/apex-annual-report-2025.pdf",
+"groups": [
+"annual-reports"
+]
+},
+{
+"title": "Annual Report 2024",
+"file": "2026/12/apex-annual-report-2024.pdf",
+"groups": [
+"annual-reports"
+]
+},
+{
+"title": "Company Profile",
+"file": "2026/12/apex-company-profile.pdf",
+"heading": "About us",
+"groups": [
+"company-documents"
+]
+},
+{
+"title": "Quality Policy",
+"file": "2026/12/apex-quality-policy.pdf",
+"heading": "Quality",
+"groups": [
+"company-documents"
+]
+},
+{
+"title": "Product Catalogue",
+"file": "2026/12/apex-product-catalogue.pdf",
+"heading": "Products",
+"groups": [
+"company-documents"
+]
+}
+],
+"incc_product": [
+{
+"title": "AX-100",
+"c1": "300 x 175 x 200 mm",
+"c2": "60 Ah",
+"c3": "12.5 kg",
+"c4": "Standard"
+},
+{
+"title": "AX-120",
+"c1": "300 x 175 x 200 mm",
+"c2": "70 Ah",
+"c3": "14.0 kg",
+"c4": "Standard"
+},
+{
+"title": "AX-150",
+"c1": "300 x 175 x 200 mm",
+"c2": "80 Ah",
+"c3": "15.2 kg",
+"c4": "Heavy duty"
+},
+{
+"title": "AX-200",
+"c1": "410 x 175 x 215 mm",
+"c2": "100 Ah",
+"c3": "19.3 kg",
+"c4": "Heavy duty"
+},
+{
+"title": "AX-220",
+"c1": "410 x 175 x 215 mm",
+"c2": "110 Ah",
+"c3": "21.0 kg",
+"c4": "Heavy duty"
+},
+{
+"title": "AX-300",
+"c1": "505 x 182 x 214 mm",
+"c2": "130 Ah",
+"c3": "25.9 kg",
+"c4": "Industrial"
+},
+{
+"title": "AX-350",
+"c1": "505 x 182 x 214 mm",
+"c2": "150 Ah",
+"c3": "28.2 kg",
+"c4": "Industrial"
+},
+{
+"title": "AX-500",
+"c1": "518 x 276 x 218 mm",
+"c2": "200 Ah",
+"c3": "33.5 kg",
+"c4": "Industrial"
+}
+],
+"incc_location": [
+{
+"title": "Pacific Power Supply",
+"address": "1450 Harbor Blvd",
+"city": "Los Angeles",
+"phone": "(213) 555-0132",
+"groups": [
+"west"
+]
+},
+{
+"title": "Bay Industrial Parts",
+"address": "220 Mission St",
+"city": "San Francisco",
+"phone": "(415) 555-0167",
+"groups": [
+"west"
+]
+},
+{
+"title": "Mountain Energy Store",
+"address": "75 Colfax Ave",
+"city": "Denver",
+"phone": "(303) 555-0119",
+"groups": [
+"west"
+]
+},
+{
+"title": "Desert Auto & Power",
+"address": "980 Camelback Rd",
+"city": "Phoenix",
+"phone": "(602) 555-0184",
+"groups": [
+"west"
+]
+},
+{
+"title": "Lakeside Supply Co.",
+"address": "310 Lake Shore Dr",
+"city": "Chicago",
+"phone": "(312) 555-0126",
+"groups": [
+"central"
+]
+},
+{
+"title": "Prairie Power Center",
+"address": "45 Grand Ave",
+"city": "Kansas City",
+"phone": "(816) 555-0158",
+"groups": [
+"central"
+]
+},
+{
+"title": "Twin Cities Power Co.",
+"address": "600 Nicollet Mall",
+"city": "Minneapolis",
+"phone": "(612) 555-0177",
+"groups": [
+"central"
+]
+},
+{
+"title": "Empire Industrial",
+"address": "210 W 34th St",
+"city": "New York",
+"phone": "(212) 555-0139",
+"groups": [
+"east"
+]
+},
+{
+"title": "Liberty Power Parts",
+"address": "18 Market St",
+"city": "Philadelphia",
+"phone": "(215) 555-0161",
+"groups": [
+"east"
+]
+},
+{
+"title": "Harbor Energy Supply",
+"address": "95 State St",
+"city": "Boston",
+"phone": "(617) 555-0145",
+"groups": [
+"east"
+]
+},
+{
+"title": "Capital Auto Center",
+"address": "1200 K St NW",
+"city": "Washington",
+"phone": "(202) 555-0173",
+"groups": [
+"east"
+]
+},
+{
+"title": "Lone Star Power",
+"address": "400 Main St",
+"city": "Houston",
+"phone": "(713) 555-0151",
+"groups": [
+"south"
+]
+},
+{
+"title": "Peach State Supply",
+"address": "55 Peachtree St",
+"city": "Atlanta",
+"phone": "(404) 555-0129",
+"groups": [
+"south"
+]
+},
+{
+"title": "Sunshine Industrial",
+"address": "800 Brickell Ave",
+"city": "Miami",
+"phone": "(305) 555-0188",
+"groups": [
+"south"
+]
+}
+],
+"incc_album": [
+{
+"title": "Our Plants",
+"images": [
+[
+"2026/12/apex-gallery-1.jpg",
+2,
+2
+],
+[
+"2026/12/apex-gallery-2.jpg",
+1,
+1
+],
+[
+"2026/12/apex-gallery-3.jpg",
+1,
+1
+],
+[
+"2026/12/apex-gallery-4.jpg",
+2,
+1
+]
+]
+},
+{
+"title": "Events & Visits",
+"images": [
+[
+"2026/12/apex-gallery-5.jpg",
+1,
+1
+],
+[
+"2026/12/apex-gallery-6.jpg",
+1,
+1
+],
+[
+"2026/12/apex-gallery-7.jpg",
+1,
+2
+],
+[
+"2026/12/apex-gallery-8.jpg",
+1,
+1
+],
+[
+"2026/12/apex-gallery-2.jpg",
+1,
+1
+]
+]
+}
+]
+},
+"pages": [
+{
+"slug": "home",
+"title": "Home",
+"content": "<!-- wp:incc/slider /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band intro\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band intro\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:paragraph {\"className\":\"kicker\"} -->\n<p class=\"kicker\">Welcome to</p>\n<!-- /wp:paragraph --><!-- wp:heading {\"className\":\"big\"} -->\n<h2 class=\"wp-block-heading big\">Apex Industries Ltd.</h2>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Apex Industries is a leading manufacturer of industrial and energy products, serving customers across the United States for more than 25 years. Our plants combine modern machinery, skilled people and strict quality control to deliver products our customers can rely on.</p>\n<!-- /wp:paragraph --><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/about/\">About the company</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:image {\"id\":\"{{id:2026/12/apex-about.jpg}}\",\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"{{url:2026/12/apex-about.jpg}}\" alt=\"Apex Industries head office\" class=\"wp-image-{{id:2026/12/apex-about.jpg}}\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band w\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band w\"><!-- wp:heading {\"className\":\"c\"} -->\n<h2 class=\"wp-block-heading c\">Why customers choose us</h2>\n<!-- /wp:heading --><!-- wp:columns {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-top\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">★</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Proven quality</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Every product is tested at each stage, from raw material to final packing.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">⚙</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Modern plants</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Automated lines and trained engineers keep output steady and precise.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">✓</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Nationwide support</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>A wide dealer network means help is never far from our customers.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/partners {\"title\":\"Trusted by\",\"style\":\"logos\"} /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band cta\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band cta\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ready to work with us?</h2>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Talk to our team about products, dealership or partnership.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Contact us</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->",
+"banner": {
+"show": ""
+}
+},
+{
+"slug": "about",
+"title": "About",
+"content": "<!-- wp:group {\"align\":\"full\",\"className\":\"band intro\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band intro\"><!-- wp:columns {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-center\"><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:image {\"id\":\"{{id:2026/12/apex-gallery-1.jpg}}\",\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} -->\n<figure class=\"wp-block-image size-large\"><img src=\"{{url:2026/12/apex-gallery-1.jpg}}\" alt=\"Apex Industries plant\" class=\"wp-image-{{id:2026/12/apex-gallery-1.jpg}}\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"center\"} -->\n<div class=\"wp-block-column is-vertically-aligned-center\"><!-- wp:heading {\"level\":1,\"className\":\"big\"} -->\n<h1 class=\"wp-block-heading big\">About Apex Industries</h1>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Apex Industries is a leading manufacturer of industrial and energy products, serving customers across the United States for more than 25 years. Our plants combine modern machinery, skilled people and strict quality control to deliver products our customers can rely on.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Apex Industries Ltd. is registered under the Companies Act and operates three production plants and a national distribution centre.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band w\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band w\"><!-- wp:columns {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-top\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">◉</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Vision</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>To be the most trusted name in industrial products, known for quality and service.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">➤</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Mission</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>To deliver reliable products made by skilled people with the best available materials and technology.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph {\"className\":\"fic\"} -->\n<p class=\"fic\"><span class=\"fi\">◆</span></p>\n<!-- /wp:paragraph --><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Values</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Integrity, safety, quality and respect for our customers, people and the environment.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/team {\"title\":\"Board of Directors & Management\"} /-->\n\n<!-- wp:incc/partners {\"title\":\"Associated Companies\",\"bg\":\"w\"} /-->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "products",
+"title": "Products",
+"content": "<!-- wp:group {\"align\":\"full\",\"className\":\"band top\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band top\"><!-- wp:heading {\"level\":1,\"className\":\"c\"} -->\n<h1 class=\"wp-block-heading c\">Our Products</h1>\n<!-- /wp:heading --><!-- wp:paragraph {\"className\":\"c lead\"} -->\n<p class=\"c lead\">A complete range of industrial products for every need. Click a model name to see its photo.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:incc/products {\"title\":\"Specifications\",\"bg\":\"w\"} /-->\n\n<!-- wp:incc/documents {\"title\":\"Catalogue\",\"group\":\"company-documents\",\"style\":\"grid\",\"order\":\"menu\",\"bg\":\"\"} /-->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "locations",
+"title": "Locations",
+"content": "<!-- wp:incc/locations {\"title\":\"Find a Dealer Near You\"} /-->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "documents",
+"title": "Documents",
+"content": "<!-- wp:incc/documents {\"title\":\"Annual Reports\",\"group\":\"annual-reports\"} /-->\n\n<!-- wp:incc/documents {\"title\":\"Company Documents\",\"group\":\"company-documents\",\"style\":\"list\",\"order\":\"menu\",\"bg\":\"\"} /-->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "gallery",
+"title": "Gallery",
+"content": "<!-- wp:incc/gallery /-->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "news",
+"title": "News",
+"content": "",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "contact",
+"title": "Contact",
+"content": "<!-- wp:incc/contact {\"title\":\"Head Office\"} /-->\n\n<!-- wp:group {\"align\":\"full\",\"className\":\"band w\",\"layout\":{\"type\":\"constrained\"}} -->\n<div class=\"wp-block-group alignfull band w\"><!-- wp:heading {\"className\":\"c\"} -->\n<h2 class=\"wp-block-heading c\">Regional Offices</h2>\n<!-- /wp:heading --><!-- wp:columns {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-columns are-vertically-aligned-top\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">New York</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>120 Madison Avenue, New York, NY<br>(212) 555-0148</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Chicago</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>88 Wacker Drive, Chicago, IL<br>(312) 555-0193</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Houston</h3>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>400 Main Street, Houston, TX<br>(713) 555-0171</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></div>\n<!-- /wp:group -->",
+"banner": {
+"image": "2026/12/apex-banner.jpg"
+}
+},
+{
+"slug": "privacy-policy",
+"title": "Privacy Policy",
+"content": "<!-- wp:html -->\n<p><em>Last updated: 18 December 2026</em></p>\n<p>This policy explains what information Apex Industries Ltd. (\"we\") collects when you use this website, and how we use it. This website is a company profile. We do not sell products on it, and we do not ask you to create an account.</p>\n<h2>Information you give us</h2>\n<p>When you send a message through the Contact Us form, we receive your name, email address, subject and message. We use them only to read and answer your message. A copy is sent to our office email and kept in the website's admin area.</p>\n<h2>Information collected automatically</h2>\n<ul>\n<li><strong>Visitor counter:</strong> to count visits, the website turns your internet address and browser type into a one-way code that cannot be turned back into your address. These records are deleted after about 40 days.</li>\n<li><strong>Server logs:</strong> like all websites, our hosting provider may keep standard technical logs (such as internet address, date and pages visited) for security and to keep the website running.</li>\n</ul>\n<h2>Cookies and browser storage</h2>\n<ul>\n<li>Your choice of light or dark mode is saved in your own browser.</li>\n<li>If you choose another language, a translation cookie is saved and the page is translated by Google Translate. Google's own privacy policy applies to that service.</li>\n<li>We do not use advertising or tracking cookies.</li>\n</ul>\n<h2>Other websites</h2>\n<p>Videos open from YouTube, and links to social media and other websites take you to services that we do not control. Their own privacy policies apply.</p>\n<h2>Sharing your information</h2>\n<p>We do not sell or rent your information. We share it only when needed to run this website (for example, with our hosting provider) or when the law requires it.</p>\n<h2>Keeping and protecting information</h2>\n<p>We keep contact messages only as long as needed to deal with them, and we take reasonable steps to protect the information we hold.</p>\n<h2>Your choices</h2>\n<p>You can ask us to see, correct or delete a message you sent us by writing to <a href=\"mailto:info@this website\">info@this website</a>.</p>\n<h2>Changes to this policy</h2>\n<p>We may update this policy from time to time. The date at the top shows when it was last changed.</p>\n<h2>Contact</h2>\n<p>Apex Industries Ltd., 500 Commerce Drive, Denver, CO 80202. Phone: (303) 555-0100. Email: <a href=\"mailto:info@this website\">info@this website</a></p>\n\n<!-- /wp:html -->"
+},
+{
+"slug": "disclaimer",
+"title": "Disclaimer",
+"content": "<!-- wp:html -->\n<p><em>Last updated: 18 December 2026</em></p>\n<p>The information on this website is provided by Apex Industries Ltd. for general information only.</p>\n<h2>Accuracy of information</h2>\n<p>We try to keep the information correct and up to date, but we make no promise that it is complete, accurate or current at all times.</p>\n<h2>Prices and specifications</h2>\n<p>Prices, product specifications, dimensions and weights shown on this website are for guidance only and may change without notice. Please confirm current prices and details with Apex Industries or an authorised dealer before buying.</p>\n<h2>Dealers</h2>\n<p>The dealer list is provided to help you find a dealer near you. Dealers are independent businesses, and Apex Industries is not responsible for their services.</p>\n<h2>Financial reports and notices</h2>\n<p>Annual reports, financial statements and notices are published for shareholders and the public as required. They are not investment advice.</p>\n<h2>Translation</h2>\n<p>Translated pages are produced automatically by Google Translate and may contain mistakes. The English text is the official version.</p>\n<h2>No liability</h2>\n<p>Apex Industries is not responsible for any loss arising from reliance on the information on this website, to the extent the law allows.</p>\n\n<!-- /wp:html -->"
+}
+],
+"posts": [
+{
+"title": "Apex Industries opens its third production plant",
+"image": "2026/12/apex-gallery-2.jpg",
+"content": "<!-- wp:paragraph -->\n<p>Apex Industries has opened its third production plant, adding new automated lines and 200 jobs.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>The plant uses renewable power and the latest quality-control systems.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"title": "Apex Industries receives ISO 14001 certification",
+"image": "2026/12/apex-gallery-6.jpg",
+"content": "<!-- wp:paragraph -->\n<p>Our environmental management system has been certified to ISO 14001, a recognition of our work to reduce waste and energy use.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"title": "Annual dealer conference 2026",
+"image": "2026/12/apex-gallery-5.jpg",
+"content": "<!-- wp:paragraph -->\n<p>More than 300 dealers from across the country joined our annual conference to see the new product range and plans for the coming year.</p>\n<!-- /wp:paragraph -->"
+}
+],
+"menus": {
+"main": [
+{
+"id": 1,
+"parent": 0,
+"title": "Home",
+"url": "/"
+},
+{
+"id": 2,
+"parent": 0,
+"title": "Company",
+"url": "#"
+},
+{
+"id": 3,
+"parent": 2,
+"title": "About",
+"url": "/about/"
+},
+{
+"id": 4,
+"parent": 2,
+"title": "Team",
+"url": "/about/#team"
+},
+{
+"id": 5,
+"parent": 2,
+"title": "Documents",
+"url": "/documents/"
+},
+{
+"id": 6,
+"parent": 0,
+"title": "Products",
+"url": "/products/"
+},
+{
+"id": 7,
+"parent": 0,
+"title": "Locations",
+"url": "/locations/"
+},
+{
+"id": 8,
+"parent": 0,
+"title": "Gallery",
+"url": "/gallery/"
+},
+{
+"id": 9,
+"parent": 0,
+"title": "News",
+"url": "/news/"
+},
+{
+"id": 10,
+"parent": 0,
+"title": "Contact",
+"url": "/contact/"
+}
+],
+"footer": [
+{
+"id": 11,
+"parent": 0,
+"title": "About",
+"url": "/about/"
+},
+{
+"id": 12,
+"parent": 0,
+"title": "Products",
+"url": "/products/"
+},
+{
+"id": 13,
+"parent": 0,
+"title": "Privacy Policy",
+"url": "/privacy-policy/"
+},
+{
+"id": 14,
+"parent": 0,
+"title": "Disclaimer",
+"url": "/disclaimer/"
+}
+]
+},
+"front": "home",
+"blog": "news"
+}
